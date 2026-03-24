@@ -1,0 +1,247 @@
+{
+    "updated_at": 1774353062.6379824,
+    "top_sellers": [
+        {
+            "id": 3321460,
+            "name": "Crimson Desert",
+            "price": 69.99,
+            "currency": "USD"
+        },
+        {
+            "id": 2868840,
+            "name": "Slay the Spire 2",
+            "price": 24.99,
+            "currency": "USD"
+        },
+        {
+            "id": 2000950,
+            "name": "Call of Duty\u00ae: Modern Warfare\u00ae",
+            "price": 5.99,
+            "currency": "USD"
+        },
+        {
+            "id": 68595,
+            "name": "Slay the Spire Collection",
+            "price": 28.11,
+            "currency": "USD"
+        },
+        {
+            "id": 1144200,
+            "name": "Ready or Not",
+            "price": 24.99,
+            "currency": "USD"
+        },
+        {
+            "id": 3552140,
+            "name": "Retro Rewind - Video Store Simulator",
+            "price": 15.92,
+            "currency": "USD"
+        },
+        {
+            "id": 1086940,
+            "name": "Baldur's Gate 3",
+            "price": 44.99,
+            "currency": "USD"
+        },
+        {
+            "id": 1808500,
+            "name": "ARC Raiders",
+            "price": 31.99,
+            "currency": "USD"
+        },
+        {
+            "id": 3065800,
+            "name": "Marathon",
+            "price": 39.99,
+            "currency": "USD"
+        },
+        {
+            "id": 1091500,
+            "name": "Cyberpunk 2077",
+            "price": 20.99,
+            "currency": "USD"
+        }
+    ],
+    "new_releases": [
+        {
+            "id": 3788500,
+            "name": "Tenvader",
+            "price": 5.99,
+            "currency": "USD"
+        },
+        {
+            "id": 3984740,
+            "name": "The Laurencia -\ub85c\ub80c\uc2a4 \uae30\ud589\ubb38-",
+            "price": 8.99,
+            "currency": "USD"
+        },
+        {
+            "id": 4298560,
+            "name": "Back alley chronicle-Episode saeki-",
+            "price": 8.99,
+            "currency": "USD"
+        },
+        {
+            "id": 4434310,
+            "name": "VampireBlaze",
+            "price": 0.0,
+            "currency": "USD"
+        },
+        {
+            "id": 3837760,
+            "name": "Genji Reincarnation: The Seven Mysteries of Shirahata High",
+            "price": 3.19,
+            "currency": "USD"
+        },
+        {
+            "id": 4490050,
+            "name": "Hentai Clicker: Scarlett is streaming",
+            "price": 2.0,
+            "currency": "USD"
+        },
+        {
+            "id": 4504010,
+            "name": "Sweetie Candy Maze: Lime",
+            "price": 1.19,
+            "currency": "USD"
+        },
+        {
+            "id": 4507750,
+            "name": "Mystologia: The Witch & The Noisy Forest",
+            "price": 0.0,
+            "currency": "USD"
+        },
+        {
+            "id": 4508850,
+            "name": "Saylor Assassin Puzzle",
+            "price": 1.19,
+            "currency": "USD"
+        },
+        {
+            "id": 1120270,
+            "name": "Hidden Rabbit",
+            "price": 0.0,
+            "currency": "USD"
+        },
+        {
+            "id": 4463750,
+            "name": "Touch My Boobs Click",
+            "price": 3.59,
+            "currency": "USD"
+        },
+        {
+            "id": 2928080,
+            "name": "Ezerath 3D",
+            "price": 2.59,
+            "currency": "USD"
+        },
+        {
+            "id": 4067720,
+            "name": "\u5948\u843d\u4e4b\u6653",
+            "price": 7.19,
+            "currency": "USD"
+        },
+        {
+            "id": 3458180,
+            "name": "Dungeon Bodega Simulator",
+            "price": 8.99,
+            "currency": "USD"
+        },
+        {
+            "id": 3941770,
+            "name": "Mizuki: Demon-Slaying Housewife",
+            "price": 11.99,
+            "currency": "USD"
+        },
+        {
+            "id": 4420290,
+            "name": "90\u00b0 North",
+            "price": 2.99,
+            "currency": "USD"
+        },
+        {
+            "id": 4488820,
+            "name": "Dam Rush XD",
+            "price": 0.0,
+            "currency": "USD"
+        },
+        {
+            "id": 2949120,
+            "name": "No Vacation for an Executioner",
+            "price": 11.19,
+            "currency": "USD"
+        },
+        {
+            "id": 4263470,
+            "name": "A Little Physics Roguelike",
+            "price": 2.99,
+            "currency": "USD"
+        },
+        {
+            "id": 4304030,
+            "name": "Detective Beebo: Night at the Mansion",
+            "price": 6.99,
+            "currency": "USD"
+        },
+        {
+            "id": 4211360,
+            "name": "Holegolic",
+            "price": 3.99,
+            "currency": "USD"
+        },
+        {
+            "id": 4275840,
+            "name": "THE UROBOROS CURSE",
+            "price": 7.79,
+            "currency": "USD"
+        },
+        {
+            "id": 3303200,
+            "name": "BitSlaps",
+            "price": 0.0,
+            "currency": "USD"
+        },
+        {
+            "id": 4487580,
+            "name": "Layer8Problem",
+            "price": 2.69,
+            "currency": "USD"
+        },
+        {
+            "id": 3692110,
+            "name": "Journey of the Garden Rose",
+            "price": 9.59,
+            "currency": "USD"
+        },
+        {
+            "id": 4335440,
+            "name": "Focus Knight: Productivity RPG",
+            "price": 0.0,
+            "currency": "USD"
+        },
+        {
+            "id": 3649420,
+            "name": "Stickman Physics Battle Arena",
+            "price": 6.99,
+            "currency": "USD"
+        },
+        {
+            "id": 737240,
+            "name": "Skipper 2",
+            "price": 4.49,
+            "currency": "USD"
+        },
+        {
+            "id": 3212050,
+            "name": "Putt in Parks",
+            "price": 7.19,
+            "currency": "USD"
+        },
+        {
+            "id": 4133190,
+            "name": "Stacking Up: A World in Progress",
+            "price": 2.99,
+            "currency": "USD"
+        }
+    ]
+}

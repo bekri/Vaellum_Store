@@ -1,0 +1,195 @@
+{
+  "fetchedAt": 1774356347,
+  "top_sellers": [
+    {
+      "game_id": "3321460",
+      "name": "Crimson Desert",
+      "fazer_name": "Crimson Desert",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "2868840",
+      "name": "Slay the Spire 2",
+      "fazer_name": "Slay the Spire 2",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "2000950",
+      "name": "Call of Duty\u00ae: Modern Warfare\u00ae",
+      "fazer_name": "Call of Duty\u00ae: Modern Warfare\u00ae",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "1144200",
+      "name": "Ready or Not",
+      "fazer_name": "Ready or Not",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "3552140",
+      "name": "Retro Rewind - Video Store Simulator",
+      "fazer_name": "Retro Rewind - Video Store Simulator",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "1086940",
+      "name": "Baldur's Gate 3",
+      "fazer_name": "Baldur's Gate 3",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "arc_raiders_row",
+      "name": "ARC Raiders",
+      "fazer_name": "ARC Raiders | ROW",
+      "type": "steamkeys"
+    },
+    {
+      "game_id": "3065800",
+      "name": "Marathon",
+      "fazer_name": "Marathon",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "1091500",
+      "name": "Cyberpunk 2077",
+      "fazer_name": "Cyberpunk 2077",
+      "type": "steam_gift"
+    }
+  ],
+  "new_releases": [
+    {
+      "game_id": "3788500",
+      "name": "Tenvader",
+      "fazer_name": "Tenvader",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "3984740",
+      "name": "The Laurencia -\ub85c\ub80c\uc2a4 \uae30\ud589\ubb38-",
+      "fazer_name": "The Laurencia -\ub85c\ub80c\uc2a4 \uae30\ud589\ubb38-",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "3837760",
+      "name": "Genji Reincarnation: The Seven Mysteries of Shirahata High",
+      "fazer_name": "\u6e90\u6c0f\u30ea\u30fc\u30a4\u30f3\u30ab\u30fc\u30cd\u30a4\u30b7\u30e7\u30f3-\u767d\u65d7\u9ad8\u6821\u4e03\u4e0d\u601d\u8b70-",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "2928080",
+      "name": "Ezerath 3D",
+      "fazer_name": "Ezerath 3D",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "3458180",
+      "name": "Dungeon Bodega Simulator",
+      "fazer_name": "Dungeon Bodega Simulator",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "3941770",
+      "name": "Mizuki: Demon-Slaying Housewife",
+      "fazer_name": "Mizuki: Demon-Slaying Housewife",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "4420290",
+      "name": "90\u00b0 North",
+      "fazer_name": "90\u00b0 North",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "2949120",
+      "name": "No Vacation for an Executioner",
+      "fazer_name": "No Vacation for an Executioner",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "3692110",
+      "name": "Journey of the Garden Rose",
+      "fazer_name": "Journey of the Garden Rose",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "3649420",
+      "name": "Stickman Physics Battle Arena",
+      "fazer_name": "Stickman Physics Battle Arena",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "737240",
+      "name": "Skipper 2",
+      "fazer_name": "Skipper 2",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "3212050",
+      "name": "Putt in Parks",
+      "fazer_name": "Putt in Parks",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "4133190",
+      "name": "Stacking Up: A World in Progress",
+      "fazer_name": "Stacking Up: A World in Progress",
+      "type": "steam_gift"
+    }
+  ],
+  "games": [
+    {
+      "game_id": "3321460",
+      "name": "Crimson Desert",
+      "fazer_name": "Crimson Desert",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "2868840",
+      "name": "Slay the Spire 2",
+      "fazer_name": "Slay the Spire 2",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "2000950",
+      "name": "Call of Duty\u00ae: Modern Warfare\u00ae",
+      "fazer_name": "Call of Duty\u00ae: Modern Warfare\u00ae",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "1144200",
+      "name": "Ready or Not",
+      "fazer_name": "Ready or Not",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "3552140",
+      "name": "Retro Rewind - Video Store Simulator",
+      "fazer_name": "Retro Rewind - Video Store Simulator",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "1086940",
+      "name": "Baldur's Gate 3",
+      "fazer_name": "Baldur's Gate 3",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "arc_raiders_row",
+      "name": "ARC Raiders",
+      "fazer_name": "ARC Raiders | ROW",
+      "type": "steamkeys"
+    },
+    {
+      "game_id": "3065800",
+      "name": "Marathon",
+      "fazer_name": "Marathon",
+      "type": "steam_gift"
+    },
+    {
+      "game_id": "1091500",
+      "name": "Cyberpunk 2077",
+      "fazer_name": "Cyberpunk 2077",
+      "type": "steam_gift"
+    }
+  ]
+}
