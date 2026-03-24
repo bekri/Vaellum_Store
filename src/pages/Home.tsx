@@ -55,12 +55,20 @@ export const Home: React.FC = () => {
           };
 
           const fetchSteam = async () => {
-            try { setSteamWalletProducts(await fazerService.getGiftCards('steam')); } 
+            try {
+              const products = await fazerService.getGiftCards('steam');
+              const importantRegions = ['GLOBAL', 'Global', 'US', 'USA', 'EU', 'Europe', 'DE', 'GB', 'FR', 'ES', 'IT', 'CA', 'AU'];
+              setSteamWalletProducts(products.filter(p => importantRegions.includes(p.region)));
+            }
             catch (e) { console.error('Steam Cards Error:', e); }
           };
 
           const fetchXbox = async () => {
-            try { setXboxGiftCardProducts(await fazerService.getGiftCards('xbox')); } 
+            try {
+              const products = await fazerService.getGiftCards('xbox');
+              const importantRegions = ['GLOBAL', 'Global', 'US', 'USA', 'EU', 'Europe', 'DE', 'GB', 'FR', 'ES', 'IT', 'CA', 'AU'];
+              setXboxGiftCardProducts(products.filter(p => importantRegions.includes(p.region)));
+            }
             catch (e) { console.error('Xbox Cards Error:', e); }
           };
 
