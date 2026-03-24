@@ -19,6 +19,18 @@ const COUNTRY_MAP: Record<string, { name: string; region: string }> = {
   'ES': { name: 'Spain', region: 'Europe' },
   'UA': { name: 'Ukraine', region: 'Europe' },
   'TR': { name: 'Turkey', region: 'Europe' },
+  'RU': { name: 'Russia', region: 'Europe' },
+  'BY': { name: 'Belarus', region: 'Europe' },
+  'EU': { name: 'Europe', region: 'Europe' },
+  'AT': { name: 'Austria', region: 'Europe' },
+  'BE': { name: 'Belgium', region: 'Europe' },
+  'NL': { name: 'Netherlands', region: 'Europe' },
+  'SE': { name: 'Sweden', region: 'Europe' },
+  'FI': { name: 'Finland', region: 'Europe' },
+  'DK': { name: 'Denmark', region: 'Europe' },
+  'IE': { name: 'Ireland', region: 'Europe' },
+  'PT': { name: 'Portugal', region: 'Europe' },
+  'GR': { name: 'Greece', region: 'Europe' },
   // Americas
   'US': { name: 'United States', region: 'Americas' },
   'CA': { name: 'Canada', region: 'Americas' },
@@ -55,7 +67,10 @@ const COUNTRY_MAP: Record<string, { name: string; region: string }> = {
   'KW': { name: 'Kuwait', region: 'ME / Africa' },
   'IL': { name: 'Israel', region: 'ME / Africa' },
   'ZA': { name: 'South Africa', region: 'ME / Africa' },
+  'EG': { name: 'Egypt', region: 'ME / Africa' },
+  'NG': { name: 'Nigeria', region: 'ME / Africa' },
   'GLOBAL': { name: 'Global', region: 'Global' },
+  'ROW': { name: 'Rest of World', region: 'Global' },
 };
 
 export const ProductDetail: React.FC = () => {
@@ -217,9 +232,15 @@ export const ProductDetail: React.FC = () => {
                   <div className="space-y-2">
                     {/* Grouping Logic with Accordion */}
                     {['Global', 'Europe', 'Americas', 'Asia', 'Oceania', 'ME / Africa'].map(continent => {
-                      const continentRegions = product.regions!.filter(r => 
-                        (COUNTRY_MAP[r.region]?.region === continent) || (continent === 'Global' && r.region === 'GLOBAL')
-                      );
+                      const continentRegions = product.regions!.filter(r => {
+                        const mapped = COUNTRY_MAP[r.region];
+                        if (mapped) return mapped.region === continent;
+
+                        // Fallback logic:
+                        // If it's a known country code but not in our map, we'll try to guess.
+                        // For now, if not in map, put it in 'Global' only if we're on the 'Global' iteration.
+                        return continent === 'Global';
+                      });
                       
                       if (continentRegions.length === 0) return null;
                       const isExpanded = expandedContinent === continent;

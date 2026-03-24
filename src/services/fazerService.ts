@@ -3,6 +3,8 @@ import { Product } from '../types';
 
 const PROXY_URL = (import.meta.env.VITE_API_URL || 'http://localhost:3002') + '/api/fazer';
 
+const MARGIN = 1.10; // 10% margin
+
 // ─── Frontend Persistent Cache ────────────────────────────────────────
 
 const CACHE_TTL = 15 * 60 * 1000; // 15 minutes
@@ -59,7 +61,7 @@ const mapGameKeyCategory = (gk: any): Product => {
     productId: gk.game_id,
     title: gk.name,
     description: `${gk.name} — digital game key.`,
-    price: Number(gk.min_price || 0),
+    price: Number(gk.min_price || 0) * MARGIN,
     currency: 'USD',
     category: gk.type === 'steamkeys' ? 'Steam' : gk.type === 'xboxkeys' ? 'Xbox' : 'Games',
     imageUrl: gk.icon_url || (gk.appid ? `https://steamcdn-a.akamaihd.net/steam/apps/${gk.appid}/header.jpg` : 'https://images.igdb.com/igdb/image/upload/t_cover_big/nocover.png'),
@@ -81,7 +83,7 @@ const mapGameKeyProduct = (prod: any): Product => {
     productId: prod.product_id,
     title: prod.display_name || prod.name,
     description: `${prod.display_name || prod.name} — digital game key.`,
-    price: Number(prod.price || 0),
+    price: Number(prod.price || 0) * MARGIN,
     currency: (prod.currency as 'USD' | 'EUR') || 'USD',
     category: 'Games',
     imageUrl: prod.icon_url || (prod.appid ? `https://steamcdn-a.akamaihd.net/steam/apps/${prod.appid}/header.jpg` : 'https://images.igdb.com/igdb/image/upload/t_cover_big/nocover.png'),
@@ -106,7 +108,7 @@ const mapGiftCardProduct = (gc: any): Product => {
     productId: gc.id,
     title: name,
     description: `${name} gift card — instant digital delivery.`,
-    price: Number(gc.price || 0),
+    price: Number(gc.price || 0) * MARGIN,
     currency: (gc.face_currency as 'USD' | 'EUR') || 'USD',
     category: 'Gift Cards',
     imageUrl: gc.icon_url || 'https://images.igdb.com/igdb/image/upload/t_cover_big/nocover.png',
@@ -172,7 +174,7 @@ const mapSteamGiftGame = (appid: number, data: any): Product => {
     productId: String(ed.package_id || ''),
     title: ed.edition || 'Steam Gift',
     description: `Steam Digital Gift — ${ed.edition}. Requires Steam invite URL.`,
-    price: defaultReg.price || 0,
+    price: (defaultReg.price || 0) * MARGIN,
     currency: 'USD',
     category: 'Steam',
     imageUrl: `https://steamcdn-a.akamaihd.net/steam/apps/${appid}/header.jpg`,
@@ -184,9 +186,9 @@ const mapSteamGiftGame = (appid: number, data: any): Product => {
     gameId: String(appid),
     regions: allRegions.map((r: any) => ({
       region: r.region,
-      price: r.price,
+      price: r.price * MARGIN,
       packageId: ed.package_id,
-      oldPrice: r.price_original,
+      oldPrice: r.price_original ? r.price_original * MARGIN : undefined,
       discount: r.discount
     }))
   };
@@ -247,7 +249,7 @@ export const fazerService = {
                 productId: String(ed.package_id),
                 title: tg.name,
                 description: `${tg.name} — Steam Gift. Requires Steam invite URL.`,
-                price: region?.price || 0,
+                price: (region?.price || 0) * MARGIN,
                 currency: 'USD',
                 category: 'Steam',
                 imageUrl: `https://steamcdn-a.akamaihd.net/steam/apps/${appid}/header.jpg`,
@@ -260,9 +262,9 @@ export const fazerService = {
                 gameId: String(appid),
                 regions: allRegions.map((r: any) => ({
                   region: r.region,
-                  price: r.price,
+                  price: r.price * MARGIN,
                   packageId: ed.package_id,
-                  oldPrice: r.price_original,
+                  oldPrice: r.price_original ? r.price_original * MARGIN : undefined,
                   discount: r.discount
                 }))
               });
@@ -436,7 +438,16 @@ export const fazerService = {
       if (gameMatch) {
         const prodResp = await cachedPost(`${PROXY_URL}/gamekeys/products`, { game_id: id });
         const products = prodResp.products || [];
-        if (products.length > 0) return mapGameKeyProduct(products[0]);
+        if (products.length > 0) {
+          const best = products.sort((a: any, b: any) => a.price - b.price)[0];
+          const mapped = mapGameKeyProduct(best);
+          // Aggregate all products into regions array
+          mapped.regions = products.map((p: any) => ({
+            region: p.region || 'Global',
+            price: p.price * MARGIN,
+          }));
+          return mapped;
+        }
         return mapGameKeyCategory(gameMatch);
       }
 
